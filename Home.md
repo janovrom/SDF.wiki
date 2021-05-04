@@ -24,7 +24,7 @@ Precomputing noise is done in OpenGL compute shader and speeds up the rendering 
 
 Noise on the fly        |  Noise texture
 :-------------------------:|:-------------------------:
-![with noise(/images/on_the_fly.png)] | ![2018-01-17__2_](/uploads/bb83fecd1c4da3e44c7199e104f4cfaa/2018-01-17__2_.png)
+![with noise](/images/on_the_fly.png) | ![2018-01-17__2_](/uploads/bb83fecd1c4da3e44c7199e104f4cfaa/2018-01-17__2_.png)
 
 ### Sphere tracing - http://erleuchtet.org/~cupe/permanent/enhanced_sphere_tracing.pdf (listings 2)
 Sphere tracing is method of raymarching, when we take into account distance to closest object and move by this distance, since if it is closest, you can move without hitting anything else. Though this technique doesn't handle well rays that moves along the surface and leaves visible artifacts - it moves slightly above the ground in small steps and until it runs out of available iterations steps, since we can't have infinite loops in shaders. This is solved using paper (link above) about step over-relaxation.
